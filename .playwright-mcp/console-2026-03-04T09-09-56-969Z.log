@@ -1,0 +1,4 @@
+[     333ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://magicv.art/zh/app:0
+[     570ms] ReferenceError: __name is not defined
+    at https://magicv.art/zh/app:9:7
+    at https://magicv.art/zh/app:24:7

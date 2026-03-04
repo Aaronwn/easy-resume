@@ -1,0 +1,3 @@
+[    3024ms] ReferenceError: __name is not defined
+    at https://magicv.art/zh:9:7
+    at https://magicv.art/zh:24:7
